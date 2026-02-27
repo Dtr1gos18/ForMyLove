@@ -1,10 +1,11 @@
-import { useState, useRef } from "react";
-import { motion, AnimatePresence, useInView } from "framer-motion";
+import { useRef, useState } from "react";
+import { AnimatePresence, useInView, motion } from 'framer-motion';
 import FlipCard from "@/components/FlipCard";
 import FunQuiz from "@/components/FunQuiz";
 import MatchingGame from "@/components/MatchingGame";
 import SurpriseExam from "@/components/SurpriseExam";
 import StickyNotes from "@/components/StickyNotes";
+
 
 const flipCards = [
   { front: "Nuestro primer día juntos", back: "/assets/dayOne.jpeg", emoji: "🥰" },
@@ -253,10 +254,10 @@ const Index = () => {
                   <h2 className="font-display text-xl font-bold text-secondary-foreground">
                     En resumen...
                   </h2>
-                   <p className="font-body text-secondary-foreground/90 text-sm leading-relaxed">
-                     No soy de palabras bonitas ni de cartas largas. Pero sí sé que contigo todo es más divertido, más random, y mucho mejor. Gracias por ser mi persona favorita, profe. 💜
-                   </p>
-                   <div className="pt-2">
+                  <p className="font-body text-secondary-foreground/90 text-sm leading-relaxed">
+                    No soy de palabras bonitas ni de cartas largas. Pero sí sé que contigo todo es más divertido, más random, y mucho mejor. Gracias por ser mi persona favorita, profe. 💜
+                  </p>
+                  <div className="pt-2">
                     <motion.div
                       animate={{ y: [0, -5, 0] }}
                       transition={{ repeat: Infinity, duration: 1.5 }}
