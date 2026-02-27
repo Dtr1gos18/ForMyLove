@@ -21,15 +21,10 @@ const emojis = ["💜", "🌟", "📚", "🦋"];
 const Index = () => {
   const [entered, setEntered] = useState(false);
   const quizRef = useRef(null);
-  const quizInView = useInView(quizRef, { once: true });
   const matchRef = useRef(null);
-  const matchInView = useInView(matchRef, { once: true });
   const examRef = useRef(null);
-  const examInView = useInView(examRef, { once: true });
-  const notesRef = useRef(null);
-  const notesInView = useInView(notesRef, { once: true });
+  const notesRef = useRef(null);;
   const finalRef = useRef(null);
-  const finalInView = useInView(finalRef, { once: true });
 
   return (
     <div className="min-h-screen bg-background overflow-x-hidden">
@@ -159,7 +154,7 @@ const Index = () => {
               <section ref={quizRef}>
                 <motion.div
                   initial={{ opacity: 0, y: 30 }}
-                  animate={quizInView ? { opacity: 1, y: 0 } : {}}
+                  animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5 }}
                   className="space-y-4"
                 >
@@ -186,7 +181,7 @@ const Index = () => {
               <section ref={matchRef}>
                 <motion.div
                   initial={{ opacity: 0, y: 30 }}
-                  animate={matchInView ? { opacity: 1, y: 0 } : {}}
+                  animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5 }}
                 >
                   <MatchingGame />
@@ -204,7 +199,7 @@ const Index = () => {
               <section ref={examRef}>
                 <motion.div
                   initial={{ opacity: 0, y: 30 }}
-                  animate={examInView ? { opacity: 1, y: 0 } : {}}
+                  animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5 }}
                 >
                   <SurpriseExam />
@@ -222,7 +217,7 @@ const Index = () => {
               <section ref={notesRef}>
                 <motion.div
                   initial={{ opacity: 0, y: 30 }}
-                  animate={notesInView ? { opacity: 1, y: 0 } : {}}
+                  animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5 }}
                 >
                   <StickyNotes />
@@ -240,7 +235,7 @@ const Index = () => {
               <section ref={finalRef}>
                 <motion.div
                   initial={{ opacity: 0, scale: 0.9 }}
-                  animate={finalInView ? { opacity: 1, scale: 1 } : {}}
+                  animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.6, type: "spring" }}
                   className="brutal-card bg-secondary p-6 text-center space-y-4"
                 >
