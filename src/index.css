@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 270 30% 97%;
+    --foreground: 0 0% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+
+    --primary: 270 60% 62%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 290 40% 72%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 270 20% 92%;
+    --muted-foreground: 270 10% 40%;
+
+    --accent: 320 60% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 8%;
+    --input: 0 0% 8%;
+    --ring: 270 60% 62%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --font-display: 'Syne', sans-serif;
+    --font-body: 'Space Grotesk', sans-serif;
+
+    --shadow-brutal: 4px 4px 0px hsl(0 0% 8%);
+    --shadow-brutal-lg: 6px 6px 0px hsl(0 0% 8%);
+    --shadow-brutal-hover: 2px 2px 0px hsl(0 0% 8%);
+  }
+
+  .dark {
+    --background: 0 0% 8%;
+    --foreground: 30 50% 96%;
+    --card: 0 0% 12%;
+    --card-foreground: 30 50% 96%;
+    --popover: 0 0% 12%;
+    --popover-foreground: 30 50% 96%;
+    --primary: 270 60% 62%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 290 40% 72%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 270 10% 18%;
+    --muted-foreground: 270 15% 65%;
+    --accent: 320 60% 65%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 30 50% 96%;
+    --input: 30 50% 96%;
+    --ring: 270 60% 62%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer components {
+  .brutal-card {
+    @apply bg-card border-2 border-foreground rounded-lg;
+    box-shadow: var(--shadow-brutal);
+  }
+
+  .brutal-card:hover {
+    box-shadow: var(--shadow-brutal-hover);
+    transform: translate(2px, 2px);
+  }
+
+  .brutal-card:active {
+    box-shadow: none;
+    transform: translate(4px, 4px);
+  }
+
+  .brutal-button {
+    @apply bg-primary text-primary-foreground border-2 border-foreground font-bold py-3 px-6 rounded-lg cursor-pointer;
+    font-family: var(--font-display);
+    box-shadow: var(--shadow-brutal);
+    transition: all 0.1s ease;
+  }
+
+  .brutal-button:hover {
+    box-shadow: var(--shadow-brutal-hover);
+    transform: translate(2px, 2px);
+  }
+
+  .brutal-button:active {
+    box-shadow: none;
+    transform: translate(4px, 4px);
+  }
+
+  .brutal-button-secondary {
+    @apply bg-secondary text-secondary-foreground border-2 border-foreground font-bold py-3 px-6 rounded-lg cursor-pointer;
+    font-family: var(--font-display);
+    box-shadow: var(--shadow-brutal);
+    transition: all 0.1s ease;
+  }
+
+  .brutal-button-secondary:hover {
+    box-shadow: var(--shadow-brutal-hover);
+    transform: translate(2px, 2px);
+  }
+
+  .brutal-button-accent {
+    @apply bg-accent text-accent-foreground border-2 border-foreground font-bold py-3 px-6 rounded-lg cursor-pointer;
+    font-family: var(--font-display);
+    box-shadow: var(--shadow-brutal);
+    transition: all 0.1s ease;
+  }
+
+  .brutal-button-accent:hover {
+    box-shadow: var(--shadow-brutal-hover);
+    transform: translate(2px, 2px);
+  }
+}
