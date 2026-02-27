@@ -250,7 +250,7 @@ const Index = () => {
                     En resumen...
                   </h2>
                   <p className="font-body text-secondary-foreground/90 text-sm leading-relaxed">
-                    No soy de palabras bonitas ni de cartas largas. Pero sí sé que contigo todo es más divertido, más random, y mucho mejor. Gracias por ser mi persona favorita, profe. 💜
+                    No soy tanto de palabras bonitas. Pero sí sé que contigo todo es muy diferente. Gracias por ser mi persona favorita, profe capilucha. 💜
                   </p>
                   <div className="pt-2">
                     <motion.div
