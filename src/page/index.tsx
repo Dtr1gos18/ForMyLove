@@ -127,7 +127,7 @@ const Index = () => {
                 className="text-center space-y-3"
               >
                 <h2 className="font-display text-2xl font-bold text-foreground">
-                  Razones por las que molas 🤘
+                  Foticos juntos 🥰
                 </h2>
                 <p className="text-sm text-muted-foreground font-body">
                   Toca las tarjetas para descubrirlas
