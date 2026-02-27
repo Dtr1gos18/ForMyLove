@@ -7,15 +7,15 @@ import SurpriseExam from "@/components/SurpriseExam";
 import StickyNotes from "@/components/StickyNotes";
 
 const flipCards = [
-  { front: "Nuestro primer día juntos", back: "/src/assets/dayOne.jpeg", emoji: "🥰" },
-  { front: "Primer pueblo juntos", back: "/src/assets/firstTownTogether.jpeg", emoji: "🏞️" },
-  { front: "El día más especial", back: "/src/assets/bestDay.jpeg", emoji: "👩🏻‍🤝‍🧑🏻" },
-  { front: "El mejor lugar", back: "/src/assets/bestSiteDinner.jpeg", emoji: "🍽️" },
-  { front: "La foto más cute", back: "/src/assets/veryCute.jpeg", emoji: "😻" },
-  { front: "Más aventuras a pueblos", back: "/src/assets/moreTownTogether.jpeg", emoji: "🛵" },
+  { front: "Nuestro primer día juntos", back: "/assets/dayOne.jpeg", emoji: "🥰" },
+  { front: "Primer pueblo juntos", back: "/assets/firstTownTogether.jpeg", emoji: "🏞️" },
+  { front: "El día más especial", back: "/assets/bestDay.jpeg", emoji: "👩🏻‍🤝‍🧑🏻" },
+  { front: "El mejor lugar", back: "/assets/bestSiteDinner.jpeg", emoji: "🍽️" },
+  { front: "La foto más cute", back: "/assets/veryCute.jpeg", emoji: "😻" },
+  { front: "Más aventuras a pueblos", back: "/assets/moreTownTogether.jpeg", emoji: "🛵" },
 ];
 
-const emojis = ["💜", "🔥", "🌟", "🎯", "📚", "🦋"];
+const emojis = ["💜", "🌟", "📚", "🦋"];
 
 const Index = () => {
   const [entered, setEntered] = useState(false);
